@@ -1,0 +1,39 @@
+================================================================================
+HYPOTHESIS TESTING RESULTS - WEEK 7 STATISTICAL ANALYSIS
+================================================================================
+
+TEST 1: ANOVA - Regional Sales
+  Statistic: 2.1644
+  P-value: 0.0972
+  Significant (α=0.05): NO
+  Conclusion: No regional differences
+
+TEST 2: T-test - Churn vs Tenure
+  Statistic: -13.2034
+  P-value: 0.0000
+  Significant (α=0.05): YES
+  Conclusion: Tenure affects churn
+
+TEST 3: T-test - Customer Value
+  Statistic: 8.3470
+  P-value: 0.0000
+  Significant (α=0.05): YES
+  Conclusion: Quantity affects value
+
+================================================================================
+CONFIDENCE INTERVALS (95%)
+================================================================================
+
+Total Sales:     $123,650 ± $19,874
+Quantity:        4.78 ± 0.51
+Tenure:          36.53 ± 1.82 months
+Monthly Charges: $114 ± $5
+
+================================================================================
+CORRELATION ANALYSIS
+================================================================================
+
+Quantity ↔ Total_Sales         r=+0.688 (Moderate positive correlation)
+Price ↔ Total_Sales            r=+0.646 (Moderate positive correlation)
+Tenure ↔ TotalCharges          r=-0.006 (Very Weak negative correlation)
+MonthlyCharges ↔ TotalCharges  r=-0.042 (Very Weak negative correlation)
